@@ -1,0 +1,21 @@
+{
+  "name": "harris-signal",
+  "displayName": "Harris Signal",
+  "version": "1.0.0",
+  "description": "Short-form social video, edited and posted for you. Get a free remix of your posts, compare yourself to competitors, see plans and prices, and check your status as a client.",
+  "author": {
+    "name": "Harris Signal",
+    "email": "hello@harrissignal.com",
+    "url": "https://harrissignal.com"
+  },
+  "homepage": "https://harrissignal.com",
+  "license": "MIT",
+  "keywords": [
+    "social media",
+    "short-form video",
+    "content repurposing",
+    "marketing agency",
+    "competitor benchmark"
+  ],
+  "privacyPolicyUrl": "https://harrissignal.com/privacy"
+}

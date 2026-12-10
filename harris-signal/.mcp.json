@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "harris-signal": {
+      "type": "http",
+      "url": "https://harrissignal.com/mcp"
+    }
+  }
+}

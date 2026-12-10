@@ -1,0 +1,17 @@
+{
+  "name": "harris-signal",
+  "owner": {
+    "name": "Harris Signal",
+    "email": "hello@harrissignal.com"
+  },
+  "metadata": {
+    "description": "Harris Signal for Claude: short-form social video, edited and posted for you."
+  },
+  "plugins": [
+    {
+      "name": "harris-signal",
+      "source": "./harris-signal",
+      "description": "Short-form social video, edited and posted for you: free post remix, competitor comparison, plans and pricing, client status."
+    }
+  ]
+}
