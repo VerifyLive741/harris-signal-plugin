@@ -7,7 +7,8 @@
 In Claude, find **Harris Signal** in the plugin directory and select Install. In Claude Code:
 
 ```
-/plugin install harris-signal --marketplace VerifyLive741/harris-signal-plugin
+/plugin marketplace add VerifyLive741/harris-signal-plugin
+/plugin install harris-signal@harris-signal
 ```
 
 ## What's inside
@@ -25,6 +26,7 @@ In Claude, find **Harris Signal** in the plugin directory and select Install. In
 
 **Skills:**
 
+- **get-started**: explains Harris Signal to someone new, suggests a first step, and fixes common connector problems.
 - **free-remix**: collects your answers and post links, asks you to confirm you own the posts, and sends the request.
 - **compare-competitors**: adds up to 3 competitors to your free remix for a short "how you compare" page.
 - **plans-and-pricing**: explains the offers with live prices, helps you choose, and gets the checkout link.
@@ -51,3 +53,7 @@ Privacy: https://harrissignal.com/privacy · Terms: https://harrissignal.com/ter
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Help
+
+Setup steps for every assistant, and fixes for common problems, are at https://harrissignal.com/ai-connector. Still stuck? Email hello@harrissignal.com.
